@@ -1,0 +1,20 @@
+atributo,importancia
+age,0.5038847362698959
+avg_glucose_level,0.13124372493782513
+bmi,0.11522662956704181
+ever_married_Yes,0.050371929990018764
+hypertension,0.038067034815550016
+heart_disease,0.02442148939157853
+work_type_children,0.024353985844192544
+work_type_Self-employed,0.016783388624661513
+Residence_type_Urban,0.012984655324598126
+smoking_status_formerly smoked,0.012370833460972359
+smoking_status_never smoked,0.01226308540961109
+smoking_status_Unknown,0.011922098301137562
+work_type_Private,0.010601224153970103
+gender_Male,0.009799624180020897
+gender_Female,0.00958024785235668
+smoking_status_smokes,0.009295161753786174
+work_type_Govt_job,0.006757716723239475
+work_type_Never_worked,7.24333995433932e-05
+gender_Other,0.0

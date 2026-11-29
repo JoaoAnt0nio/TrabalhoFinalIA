@@ -1,0 +1,13 @@
+atributo,tipo_dtype,valores_ausentes,percentual_ausentes,valores_unicos
+id,int64,0,0.0,5110
+gender,str,0,0.0,3
+age,float64,0,0.0,104
+hypertension,int64,0,0.0,2
+heart_disease,int64,0,0.0,2
+ever_married,str,0,0.0,2
+work_type,str,0,0.0,5
+Residence_type,str,0,0.0,2
+avg_glucose_level,float64,0,0.0,3979
+bmi,float64,201,3.93,418
+smoking_status,str,0,0.0,4
+stroke,int64,0,0.0,2

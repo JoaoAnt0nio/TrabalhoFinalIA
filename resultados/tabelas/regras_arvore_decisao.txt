@@ -1,0 +1,40 @@
+|--- age <= 0.18
+|   |--- age <= -0.26
+|   |   |--- age <= -1.86
+|   |   |   |--- bmi <= -0.34
+|   |   |   |   |--- truncated branch of depth 2
+|   |   |   |--- bmi >  -0.34
+|   |   |   |   |--- truncated branch of depth 3
+|   |   |--- age >  -1.86
+|   |   |   |--- class: 0
+|   |--- age >  -0.26
+|   |   |--- bmi <= 2.17
+|   |   |   |--- avg_glucose_level <= -0.28
+|   |   |   |   |--- truncated branch of depth 7
+|   |   |   |--- avg_glucose_level >  -0.28
+|   |   |   |   |--- class: 0
+|   |   |--- bmi >  2.17
+|   |   |   |--- avg_glucose_level <= 0.79
+|   |   |   |   |--- class: 0
+|   |   |   |--- avg_glucose_level >  0.79
+|   |   |   |   |--- truncated branch of depth 4
+|--- age >  0.18
+|   |--- age <= 1.07
+|   |   |--- avg_glucose_level <= 1.22
+|   |   |   |--- avg_glucose_level <= -1.03
+|   |   |   |   |--- class: 0
+|   |   |   |--- avg_glucose_level >  -1.03
+|   |   |   |   |--- truncated branch of depth 7
+|   |   |--- avg_glucose_level >  1.22
+|   |   |   |--- heart_disease <= 0.50
+|   |   |   |   |--- truncated branch of depth 7
+|   |   |   |--- heart_disease >  0.50
+|   |   |   |   |--- truncated branch of depth 7
+|   |--- age >  1.07
+|   |   |--- avg_glucose_level <= 3.33
+|   |   |   |--- age <= 1.33
+|   |   |   |   |--- truncated branch of depth 7
+|   |   |   |--- age >  1.33
+|   |   |   |   |--- truncated branch of depth 7
+|   |   |--- avg_glucose_level >  3.33
+|   |   |   |--- class: 1

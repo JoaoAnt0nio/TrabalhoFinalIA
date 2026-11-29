@@ -1,0 +1,9 @@
+modelo,escalonamento,cv_f1_macro_media,cv_revocacao_macro_media,cv_roc_auc_media,cv_acuracia_media
+KNN (k=3),Sem Escalonamento,0.5247,0.5202,0.6105,0.9352
+KNN (k=3),Com StandardScaler,0.5052,0.5076,0.5781,0.943
+KNN (k=5),Sem Escalonamento,0.507,0.5093,0.674,0.9462
+KNN (k=5),Com StandardScaler,0.4916,0.5013,0.6339,0.9491
+"SVM (RBF, C=1.0, balanced)",Sem Escalonamento,0.5125,0.7566,0.8372,0.6999
+"SVM (RBF, C=1.0, balanced)",Com StandardScaler,0.5294,0.7134,0.7976,0.7498
+"SVM (RBF, C=5.0, balanced)",Sem Escalonamento,0.5123,0.7685,0.8369,0.6955
+"SVM (RBF, C=5.0, balanced)",Com StandardScaler,0.5365,0.6342,0.7637,0.8072
