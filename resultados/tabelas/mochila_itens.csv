@@ -1,0 +1,106 @@
+instancia,indice,item,tipo,peso,volume,valor
+controlada,1,A,ferramenta,4,2,6
+controlada,2,B,ração,2,4,6
+controlada,3,C,primeiros socorros,4,4,9
+controlada,4,D,iluminação,3,1,5
+controlada,5,E,abrigo,1,3,5
+expedicao_30,1,primeiros socorros-01,primeiros socorros,4,9,22
+expedicao_30,2,reservatório de água-02,reservatório de água,13,12,12
+expedicao_30,3,ferramenta-03,ferramenta,20,11,24
+expedicao_30,4,ração-04,ração,8,15,17
+expedicao_30,5,abrigo-05,abrigo,10,34,26
+expedicao_30,6,iluminação-06,iluminação,8,10,13
+expedicao_30,7,primeiros socorros-07,primeiros socorros,6,5,11
+expedicao_30,8,reservatório de água-08,reservatório de água,13,13,12
+expedicao_30,9,ferramenta-09,ferramenta,15,11,17
+expedicao_30,10,ração-10,ração,9,14,15
+expedicao_30,11,abrigo-11,abrigo,5,21,51
+expedicao_30,12,iluminação-12,iluminação,2,7,14
+expedicao_30,13,primeiros socorros-13,primeiros socorros,3,6,18
+expedicao_30,14,reservatório de água-14,reservatório de água,11,8,14
+expedicao_30,15,ferramenta-15,ferramenta,13,7,25
+expedicao_30,16,ração-16,ração,4,11,37
+expedicao_30,17,abrigo-17,abrigo,17,31,48
+expedicao_30,18,iluminação-18,iluminação,10,14,11
+expedicao_30,19,primeiros socorros-19,primeiros socorros,4,9,35
+expedicao_30,20,reservatório de água-20,reservatório de água,14,9,28
+expedicao_30,21,ferramenta-21,ferramenta,13,9,49
+expedicao_30,22,ração-22,ração,9,11,33
+expedicao_30,23,abrigo-23,abrigo,11,25,46
+expedicao_30,24,iluminação-24,iluminação,5,10,12
+expedicao_30,25,primeiros socorros-25,primeiros socorros,7,5,23
+expedicao_30,26,reservatório de água-26,reservatório de água,20,10,32
+expedicao_30,27,ferramenta-27,ferramenta,14,9,39
+expedicao_30,28,ração-28,ração,11,11,31
+expedicao_30,29,abrigo-29,abrigo,11,20,57
+expedicao_30,30,iluminação-30,iluminação,6,9,28
+expedicao_70,1,primeiros socorros-01,primeiros socorros,5,6,29
+expedicao_70,2,reservatório de água-02,reservatório de água,14,11,29
+expedicao_70,3,ferramenta-03,ferramenta,16,11,40
+expedicao_70,4,ração-04,ração,16,10,21
+expedicao_70,5,abrigo-05,abrigo,11,29,49
+expedicao_70,6,iluminação-06,iluminação,3,16,24
+expedicao_70,7,primeiros socorros-07,primeiros socorros,7,9,34
+expedicao_70,8,reservatório de água-08,reservatório de água,11,8,25
+expedicao_70,9,ferramenta-09,ferramenta,9,11,21
+expedicao_70,10,ração-10,ração,16,10,12
+expedicao_70,11,abrigo-11,abrigo,18,35,22
+expedicao_70,12,iluminação-12,iluminação,10,10,27
+expedicao_70,13,primeiros socorros-13,primeiros socorros,7,3,13
+expedicao_70,14,reservatório de água-14,reservatório de água,16,7,28
+expedicao_70,15,ferramenta-15,ferramenta,23,5,27
+expedicao_70,16,ração-16,ração,14,17,38
+expedicao_70,17,abrigo-17,abrigo,6,37,19
+expedicao_70,18,iluminação-18,iluminação,6,9,28
+expedicao_70,19,primeiros socorros-19,primeiros socorros,3,8,16
+expedicao_70,20,reservatório de água-20,reservatório de água,17,11,22
+expedicao_70,21,ferramenta-21,ferramenta,11,8,37
+expedicao_70,22,ração-22,ração,9,14,13
+expedicao_70,23,abrigo-23,abrigo,9,44,33
+expedicao_70,24,iluminação-24,iluminação,6,14,27
+expedicao_70,25,primeiros socorros-25,primeiros socorros,6,7,34
+expedicao_70,26,reservatório de água-26,reservatório de água,16,9,22
+expedicao_70,27,ferramenta-27,ferramenta,9,11,48
+expedicao_70,28,ração-28,ração,15,9,30
+expedicao_70,29,abrigo-29,abrigo,10,28,42
+expedicao_70,30,iluminação-30,iluminação,9,4,30
+expedicao_70,31,primeiros socorros-31,primeiros socorros,4,5,15
+expedicao_70,32,reservatório de água-32,reservatório de água,10,13,31
+expedicao_70,33,ferramenta-33,ferramenta,12,6,29
+expedicao_70,34,ração-34,ração,12,10,13
+expedicao_70,35,abrigo-35,abrigo,6,38,42
+expedicao_70,36,iluminação-36,iluminação,11,5,23
+expedicao_70,37,primeiros socorros-37,primeiros socorros,6,3,26
+expedicao_70,38,reservatório de água-38,reservatório de água,17,12,26
+expedicao_70,39,ferramenta-39,ferramenta,15,10,17
+expedicao_70,40,ração-40,ração,12,16,19
+expedicao_70,41,abrigo-41,abrigo,10,22,40
+expedicao_70,42,iluminação-42,iluminação,4,7,21
+expedicao_70,43,primeiros socorros-43,primeiros socorros,5,6,20
+expedicao_70,44,reservatório de água-44,reservatório de água,20,7,12
+expedicao_70,45,ferramenta-45,ferramenta,19,5,12
+expedicao_70,46,ração-46,ração,13,17,13
+expedicao_70,47,abrigo-47,abrigo,14,45,23
+expedicao_70,48,iluminação-48,iluminação,8,13,16
+expedicao_70,49,primeiros socorros-49,primeiros socorros,7,5,28
+expedicao_70,50,reservatório de água-50,reservatório de água,19,11,18
+expedicao_70,51,ferramenta-51,ferramenta,18,10,13
+expedicao_70,52,ração-52,ração,10,9,18
+expedicao_70,53,abrigo-53,abrigo,17,45,23
+expedicao_70,54,iluminação-54,iluminação,12,7,22
+expedicao_70,55,primeiros socorros-55,primeiros socorros,8,5,11
+expedicao_70,56,reservatório de água-56,reservatório de água,18,11,33
+expedicao_70,57,ferramenta-57,ferramenta,11,9,30
+expedicao_70,58,ração-58,ração,8,14,38
+expedicao_70,59,abrigo-59,abrigo,5,41,38
+expedicao_70,60,iluminação-60,iluminação,8,10,28
+expedicao_70,61,primeiros socorros-61,primeiros socorros,2,7,20
+expedicao_70,62,reservatório de água-62,reservatório de água,15,11,16
+expedicao_70,63,ferramenta-63,ferramenta,30,7,26
+expedicao_70,64,ração-64,ração,9,10,34
+expedicao_70,65,abrigo-65,abrigo,13,22,54
+expedicao_70,66,iluminação-66,iluminação,9,11,21
+expedicao_70,67,primeiros socorros-67,primeiros socorros,6,6,10
+expedicao_70,68,reservatório de água-68,reservatório de água,17,9,13
+expedicao_70,69,ferramenta-69,ferramenta,9,10,13
+expedicao_70,70,ração-70,ração,9,9,15

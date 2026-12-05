@@ -1,0 +1,10 @@
+instancia,metodo,execucoes,valor_otimo,melhor_valor,valor_medio,desvio_padrao_amostral,viabilidade_final_pct,candidatos_brutos_inviaveis_pct,otimos_encontrados,gap_medio_pct,tempo_medio_s,avaliacoes_por_execucao
+controlada,AG,10,12,12,12.0,0.0,100.0,46.573333,10,0.0,0.099131,3000
+controlada,PSO,10,12,12,12.0,0.0,100.0,60.31,10,0.0,0.044094,3000
+controlada,CLONALG,10,12,12,12.0,0.0,100.0,63.443333,10,0.0,0.054505,3000
+expedicao_30,AG,10,377,377,375.3,2.213594,100.0,46.016667,6,0.450928,0.098798,3000
+expedicao_30,PSO,10,377,377,376.8,0.632456,100.0,99.553333,9,0.05305,0.05478,3000
+expedicao_30,CLONALG,10,377,377,374.3,2.359378,100.0,72.01,4,0.71618,0.056741,3000
+expedicao_70,AG,10,867,866,862.5,3.308239,100.0,44.986667,0,0.519031,0.105772,3000
+expedicao_70,PSO,10,867,857,844.3,8.219895,100.0,99.993333,0,2.618224,0.066721,3000
+expedicao_70,CLONALG,10,867,861,849.2,9.693067,100.0,70.733333,0,2.053057,0.064248,3000

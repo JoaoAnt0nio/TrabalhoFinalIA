@@ -1,0 +1,80 @@
+{
+  "orcamento": 3000,
+  "sementes_execucao": [
+    3100,
+    3101,
+    3102,
+    3103,
+    3104,
+    3105,
+    3106,
+    3107,
+    3108,
+    3109
+  ],
+  "versao_instancias": "1",
+  "parametros": {
+    "AG": {
+      "populacao": 40,
+      "probabilidade_inicial_bit": 0.5,
+      "tamanho_torneio": 3,
+      "probabilidade_cruzamento": 0.9,
+      "probabilidade_mutacao": "1/n",
+      "elitismo": 1
+    },
+    "PSO": {
+      "populacao": 40,
+      "probabilidade_inicial_bit": 0.5,
+      "inercia": 0.7,
+      "coeficiente_individual": 1.5,
+      "coeficiente_social": 1.5,
+      "velocidade_inicial": [
+        -1.0,
+        1.0
+      ],
+      "limites_velocidade": [
+        -4.0,
+        4.0
+      ]
+    },
+    "CLONALG": {
+      "populacao": 40,
+      "probabilidade_inicial_bit": 0.5,
+      "selecionados": 10,
+      "fator_clonagem": 8,
+      "hipermutacao_minima": "1/n",
+      "hipermutacao_base": 0.2,
+      "imigrantes": 4
+    }
+  },
+  "instancias": [
+    {
+      "nome": "controlada",
+      "n_itens": 5,
+      "capacidade_peso": 6,
+      "capacidade_volume": 6,
+      "semente_instancia": null
+    },
+    {
+      "nome": "expedicao_30",
+      "n_itens": 30,
+      "capacidade_peso": 88,
+      "capacidade_volume": 112,
+      "semente_instancia": 20260230
+    },
+    {
+      "nome": "expedicao_70",
+      "n_itens": 70,
+      "capacidade_peso": 235,
+      "capacidade_volume": 279,
+      "semente_instancia": 20260270
+    }
+  ],
+  "ambiente": {
+    "cpu": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "sistema": "Linux-6.11.0-17-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "numpy": "2.5.0",
+    "matplotlib": "3.11.0"
+  }
+}

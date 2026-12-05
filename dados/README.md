@@ -4,11 +4,11 @@
 - **Nome da Base:** Stroke Prediction Dataset (`healthcare-dataset-stroke-data.csv`)
 - **Origem:** [Kaggle - Stroke Prediction Dataset](https://www.kaggle.com/datasets/fedesoriano/stroke-prediction-dataset)
 - **Autoria/Curadoria:** Federico Soriano (`fedesoriano`)
-- **Licença / Condições de Uso:** Uso educacional e acadêmico (Data files © Original Authors; disponibilizado publicamente no Kaggle para fins de pesquisa e ensino de Aprendizado de Máquina).
+- **Licença / Condições de Uso:** O curador indica uso educacional e relata que a origem da coleta é privada. A disponibilidade no Kaggle não confirma permissão de redistribuição. Consulte [a ficha da base](https://www.kaggle.com/datasets/fedesoriano/stroke-prediction-dataset) e [a investigação de proveniência](https://doi.org/10.1186/s12916-026-04981-y).
 - **Tipo de Tarefa:** Classificação Supervisionada Binária.
 
 ## 2. Descrição do Domínio e Variável-Alvo
-Segundo a Organização Mundial da Saúde (OMS), o Acidente Vascular Cerebral (AVC / *stroke*) é a segunda principal causa de morte no mundo, responsável por aproximadamente 11% do total de óbitos. Esta base reúne informações clínicas, demográficas e comportamentais de pacientes para predizer a probabilidade de ocorrência de um AVC.
+A base reúne atributos clínicos, demográficos e comportamentais e um marcador binário de AVC. Como a coleta original não é documentada, os experimentos têm finalidade didática.
 
 - **Número de Instâncias:** 5.110 pacientes
 - **Número de Atributos:** 12 colunas no total (1 identificador `id`, 10 atributos preditores e 1 variável-alvo `stroke`)
@@ -32,3 +32,9 @@ Segundo a Organização Mundial da Saúde (OMS), o Acidente Vascular Cerebral (A
 | `bmi` | Numérico contínuo | Imputação (mediana) + `StandardScaler` | Índice de Massa Corporal (possui 201 valores ausentes `'N/A'`). |
 | `smoking_status` | Categórico (4 estados) | **One-Hot Encoding** | Histórico de tabagismo: `"formerly smoked"`, `"never smoked"`, `"smokes"` ou `"Unknown"`. |
 | `stroke` | Binário (`0`/`1`) | **Variável-Alvo ($y$)** | `1` se o paciente sofreu AVC, `0` caso contrário. |
+
+## 4. Download para reprodução local
+
+Abra a ficha no Kaggle, baixe o CSV e coloque `healthcare-dataset-stroke-data.csv` em `dados/brutos/`. O comando `python -m codigo.supervisionado.preprocessamento` recria localmente as matrizes em `dados/processados/`. Essas matrizes contêm registros individuais derivados do original.
+
+Confirme os direitos de redistribuição dos CSVs originais e derivados antes de publicar uma versão que inclua esses arquivos.
