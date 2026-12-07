@@ -28,7 +28,7 @@ IA/
 │       ├── preprocessamento.py                      # Divisão estratificada e ColumnTransformer (One-Hot + StandardScaler)
 │       ├── avaliacao.py                             # Métricas macro, StratifiedKFold (5 folds) e gráficos
 │       └── treinar_modelos.py                       # Busca de hiperparâmetros, avaliação final e exportação
-├── relatorio/                                        # PDF e fonte do relatório técnico
+├── relatorio/                                        # Relatório técnico em PDF
 ├── tests/                                            # Validação da mochila e dos otimizadores
 └── resultados/
     ├── figuras/                                     # Gráficos da EDA, Matrizes de Confusão, Curvas ROC e Árvore
@@ -150,14 +150,13 @@ Os três algoritmos usam o mesmo vetor, reparo determinístico e avaliador. O av
 
 População inicial de 40 candidatos com bits amostrados de Bernoulli(0,5). São 10 execuções por método e instância, com sementes `3100` a `3109` e orçamento de 3.000 avaliações por execução, incluindo população inicial e todos os candidatos novos. O protocolo registra o melhor valor ao fim de cada avaliação. O relógio inclui a busca e o reparo. A referência exata é calculada fora do orçamento e dos tempos medidos.
 
-## 8. Reprodução da Parte 2 e do relatório
+## 8. Reprodução da Parte 2
 
 Com o mesmo ambiente virtual ativo, execute na raiz do projeto:
 
 ```bash
 python -m unittest discover -s tests -v
 python -m codigo.otimizacao.experimento
-python relatorio/gerar_relatorio.py
 ```
 
 A Parte 2 gera `resultados/figuras/mochila_convergencia.png` e os seguintes arquivos em `resultados/tabelas/`:
